@@ -134,13 +134,15 @@ def main():
         # No absolute RPATH: the installer registers the library directory above.
         run(['cc', '-O2', '-shared', '-fPIC', *includes, '-I'+str(prefix/'include/opencc'),
              PACKAGE/'sources/opencc_persistent.c', '-L'+str(prefix/'lib'), '-lopencc', '-o', candidate])
-        php_test = r'''$root=$argv[1];$out=[];foreach(['s2twp','tw2sp']as$c){$h=opencc_open($root.'/share/opencc/'.$c.'.json');if($h===false)throw new Exception(opencc_error());$out[$c]=opencc_convert('他的士兵坐的士，鼠标和软件，漢語小說',$h);opencc_close($h);}echo json_encode(['version'=>phpversion('opencc'),'diagnostics'=>function_exists('opencc_experiment_stats'),'output'=>$out],JSON_UNESCAPED_UNICODE);'''
+        php_test = r'''$root=$argv[1];$out=[];foreach(['s2twp','tw2sp']as$c){$h=opencc_open($root.'/share/opencc/'.$c.'.json');if($h===false)throw new Exception(opencc_error());$out[$c]=opencc_convert('他的士兵坐的士，鼠标和软件，漢語小說',$h);$out[$c.'_variants']=opencc_convert('ㄧ妳砲竉茍蠂褔覇涷踫満',$h);opencc_close($h);}echo json_encode(['version'=>phpversion('opencc'),'diagnostics'=>function_exists('opencc_experiment_stats'),'output'=>$out],JSON_UNESCAPED_UNICODE);'''
         env = dict(os.environ);env.pop('LD_LIBRARY_PATH', None);env['PHP_INI_SCAN_DIR'] = ''
         result = json.loads(run([php, '-n', '-d', 'extension='+str(candidate), '-r', php_test, str(prefix)], env=env))
         if result['version'] != '1.0.0-persistent' or result['diagnostics']:
             raise RuntimeError('扩展自检失败。')
         if not reuse and result['output']['s2twp'] != '他的士兵坐計程車，滑鼠和軟體，漢語小說':
             raise RuntimeError('新安装的定制字典输出不匹配。')
+        if not reuse and result['output']['tw2sp_variants'] != '一你炮宠苟蝶福霸冻碰满':
+            raise RuntimeError('补充字典未生效。')
         extdir.mkdir(parents=True, exist_ok=True)
         save_and_write(extdir/'opencc.so', candidate.read_bytes(), 0o755)
         for ini in enable_targets.values():

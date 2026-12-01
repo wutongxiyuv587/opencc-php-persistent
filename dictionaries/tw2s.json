@@ -40,5 +40,13 @@
         "match_policy": "short_circuit"
       }
     }
+  ],
+  "normalization": [
+    {
+      "dict": {
+        "type": "ocd2",
+        "file": "CustomVariants.ocd2"
+      }
+    }
   ]
 }

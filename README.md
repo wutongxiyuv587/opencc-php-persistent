@@ -18,7 +18,7 @@
 以 root 执行，或使用 sudo：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.1/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.2/install.sh | sudo bash
 ```
 
 脚本自动安装构建工具，下载固定版本，编译安装 OpenCC 和 PHP 扩展，配置库搜索及扩展加载，完成转换自检并清理临时文件。Python 仅使用标准库，不需要 pip、虚拟环境或手工运行多个 Python 步骤。
@@ -26,7 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persisten
 默认自动检测 PHP 8.5 的 `php-config`。如果有多套 PHP，建议明确指定：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.1/install.sh \
+curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.2/install.sh \
   | sudo bash -s -- --php-config /www/server/php/85/bin/php-config
 ```
 
@@ -82,7 +82,7 @@ opencc_close($converter);
 
 ## 优化字典
 
-保留通用词组及地区用词修正，详见 [字典说明](dictionaries/README.md)。`search-variants.json` 是可选的搜索归一化表，不会自动更改 OpenCC 的文本转换结果；应用可根据需要自行使用。
+保留通用词组及地区用词修正，详见 [字典说明](dictionaries/README.md)。补充异体字映射由 `CustomVariants.ocd2` 在分词前执行，已接入 `tw2s.json` 和 `tw2sp.json`。直接调用 OpenCC 即可生效，无需 PHP 额外替换。已有安装默认保留原字典，升级字典时请先核对并保留自己的其他词条。
 
 ## 验证范围
 

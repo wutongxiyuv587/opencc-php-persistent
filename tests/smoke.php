@@ -15,4 +15,9 @@ foreach (['s2twp', 'tw2sp'] as $config) {
     if (opencc_convert($input, $b) !== $expected) throw new RuntimeException('Closing one handle affected another');
     opencc_close($b);
 }
+$h = opencc_open($root . '/share/opencc/tw2sp.json');
+if (opencc_convert('ㄧ妳砲竉茍蠂褔覇涷踫満', $h) !== '一你炮宠苟蝶福霸冻碰满') {
+    throw new RuntimeException('Supplemental dictionary is not enabled');
+}
+opencc_close($h);
 echo "OpenCC smoke test passed.\n";

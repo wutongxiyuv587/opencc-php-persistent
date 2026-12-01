@@ -2,7 +2,7 @@
 set -euo pipefail
 
 REPOSITORY="wutongxiyuv587/opencc-php-persistent"
-RELEASE="v1.0.0"
+RELEASE="v1.0.1"
 CHECK_ONLY=0
 for argument in "$@"; do
     if [[ "$argument" == "--check" || "$argument" == "--help" || "$argument" == "-h" ]]; then

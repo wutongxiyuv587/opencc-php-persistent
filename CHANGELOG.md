@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+- Normalize text line endings and update dictionary checksums for GitHub source archives.
+
 ## v1.0.0
 
 - PHP 8.5 NTS process-local converter reuse with independent request handles.

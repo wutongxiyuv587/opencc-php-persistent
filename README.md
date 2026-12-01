@@ -18,7 +18,7 @@
 以 root 执行，或使用 sudo：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.0/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.1/install.sh | sudo bash
 ```
 
 脚本自动安装构建工具，下载固定版本，编译安装 OpenCC 和 PHP 扩展，配置库搜索及扩展加载，完成转换自检并清理临时文件。Python 仅使用标准库，不需要 pip、虚拟环境或手工运行多个 Python 步骤。
@@ -26,7 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persisten
 默认自动检测 PHP 8.5 的 `php-config`。如果有多套 PHP，建议明确指定：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.0/install.sh \
+curl -fsSL https://raw.githubusercontent.com/wutongxiyuv587/opencc-php-persistent/v1.0.1/install.sh \
   | sudo bash -s -- --php-config /www/server/php/85/bin/php-config
 ```
 

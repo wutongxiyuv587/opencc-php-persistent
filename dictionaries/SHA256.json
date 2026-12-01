@@ -1,0 +1,19 @@
+{
+  "CJK_Compatibility_Ideographs.ocd2": "4b1faa6649012f524068ec18c0fb520ead343c11cbe0a8e4c8853ca61369d666",
+  "s2twp.json": "23825f9bdf7c1f3c602e8eb14778a4e36bcd3dcaed3bdf03fd22e2ce268cc2d9",
+  "search-variants.json": "979473caae427164f5f2aa77eafb0cf0e09b365e145e57c7850f6ac3161ff0d6",
+  "STCharacters.ocd2": "94639fe1d2bbeb3dcb4f29a297cda70ecfd26425b8a935f4b6bac0746c3987f2",
+  "STPhrases_GeneratedFromRegionalPhrases.ocd2": "815bbb98c644095fb0bfd76dbf259b9da4350a19d4927b2342e7928fb26b20e2",
+  "STPhrases.ocd2": "c472f936ab624e8887ed48c2572d0af68b904f0be72d98e237a6b8c1f5de024d",
+  "TSCharacters.ocd2": "7a994de7900707925fac9c68728a6bb9cf3059870426f661cf31b601efbf5f2f",
+  "TSCharactersExt.ocd2": "e2b0286801dcd1d26119d19ba8b8a35cde021ec173468255d117c4c0951b2906",
+  "TSPhrases.ocd2": "2b722237cc00a4ac985790deb6a68c99f34de10e980a0029ac82c72b0f7ae22b",
+  "tw2s.json": "60b7739d7faa3d3086005f62975de559d12fe21e5b381d1ca1653eef1c6c8765",
+  "tw2sp.json": "20cb61f81b0a585625ab3dd633fc81147e151e6eacd9bd646de9338b9c4850d2",
+  "TWPhrases.ocd2": "483c57cf44729d8e89fd1e07ddf07d00d5c782dc6d50837f6a26610dba1c75c2",
+  "TWPhrasesRev.ocd2": "839f5a71c1f02f594f23a54815d9bca4656ca661a7e32805504c67420496da47",
+  "TWVariants.ocd2": "ed89fe928857500a77cbb601be4a1769da34ce863875eaae18d1d50bd036db5e",
+  "TWVariantsPhrases.ocd2": "a9c356943779f1d9af8b38751fe9222a02dc211a56c83f83871cfc8558afe178",
+  "TWVariantsRev.ocd2": "fc043bdf0224666921983f2badcac8faa5e59d8a681a5525c527c9926f66775d",
+  "TWVariantsRevPhrases.ocd2": "ae91cb45c12f737bde2b9e340c38efaa7e1868cf55e59a62cc8199de020113e2"
+}
